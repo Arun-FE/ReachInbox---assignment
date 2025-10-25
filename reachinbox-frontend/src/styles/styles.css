@@ -1,0 +1,21 @@
+body { font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background:#f5f7fb; margin:0 }
+.container { max-width:900px; margin:28px auto; padding:16px }
+.header { font-size:22px; font-weight:700; margin-bottom:12px }
+.filters { display:flex; gap:8px; margin-bottom:12px }
+.input, select, button { padding:8px; border-radius:6px; border:1px solid #d1d5db }
+.email-list { display:flex; flex-direction:column; gap:10px }
+.email-card { background:white; padding:12px; border-radius:8px; box-shadow:0 2px 6px rgba(0,0,0,0.06) }
+.email-subject { font-weight:600 }
+.email-meta { color:#6b7280; font-size:13px }
+.label { padding:4px 8px; border-radius:12px; color:white; font-size:12px }
+
+/* labels */
+.label.Interested { background:#16a34a }
+.label.Not_Interested { background:#ef4444 }
+.label.Meeting_Booked { background:#2563eb }
+.label.Spam { background:#6b7280 }
+.label.Out_of_Office { background:#f59e0b }
+
+/* modal basic */
+.modal { position:fixed; inset:0; background:rgba(0,0,0,0.4); display:flex; align-items:center; justify-content:center }
+.modal-content { background:white; padding:20px; border-radius:8px; max-width:800px; width:90% }
